@@ -3,15 +3,9 @@
 # 1 Direction
 ### Topic: Subject Explorer for Library
 
-**About**: Catalog search answers "find items about X." This system answers a different question for
-people who do not know the right search term: **"what is X connected to, and how?"**
+**About**: This catalog search tool aids search and findability by resolving the issue when people do not know the right search term and answers **"what is X connected to, and how?"** It creates a weighted graph that links topics from the LoC Free to Use and Reuse metadata collection (https://data.labs.loc.gov/free-to-use/) and offers related topic search, with Dijkstra's topic-to-topic paths with hub-penalized edge costs to avoid generic hubs like "united states" (BFS ran through a hub 80% of the time), and a kid-friendly mode. The target grade is an A.
 
-- **Input:** a topic word (e.g. "lighthouses") or a pair of topics.
-- **Output:** (a) related topics ranked by how strongly they overlap with the query, each with
-  the catalog items that justify the link; (b) a chain of topics linking two topics, each hop
-  backed by and showing real items (c) kid-friendly search method tbd
 
-### Data Source:
 
 | | |
 |---|---|
@@ -21,28 +15,22 @@ people who do not know the right search term: **"what is X connected to, and how
 | Size | 2,610 records, one per digital object |
 | Access | Direct download, no key. Data is a snapshot; live collection may have changed. |
 
-### Data Structure/Algorithm I am using: DJS
-
-
-### Target Grade: A
 
 # 2 Progress:
-Repository Link:
+Repository Link: https://github.com/macdashcam/LOC_Subject_Explorer
+
 What runs?
 data_v2.ipynb
 - Jupyter Notebook that runs a preliminary version of the subject connector.
-- sampling results in data_v2_ipynb_output in checkin_outputs folder.
+- sampling results in data_v2_ipynb_output in checkin_outputs folder in Github Repo.
 
 command_line_v2
 - Command line tool 
-- sampling results as screenshots in checkin_outputs
+- sampling results as screenshots in checkin_outputs in GitHub Repo
 
 kid-friendly.ipynb
-- output in review folder
-
-
+- creates human-review files of topic keywords for kid-friendly mode. output is in the review folder in GitHub Repo
 
 
 # 3 Confirmation
 I have read the Final Deliverables document, and I understand what the final submission must contain.
-Question - What advice do you have for me to bring this project to an A or A- level?
