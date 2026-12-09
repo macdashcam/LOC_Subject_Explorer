@@ -1,0 +1,39 @@
+maybe limit to nouns- use NLTK toolkit
+
+drug,4,3,Notes | Subject_headings | Subjects,"[A nurse hands a cup of methadone to a man in a medical clinic  at 456 C St., N. || Swim for health in safe and pure pools"
+word - negro (add context)
+slave
+slavery
+klux,1,1,Notes,Within Our Gates
+klan,1,1,Notes,Within Our Gates
+confederate
+racism
+anti-semitism,1,1,Notes,The House I Live In
+
+
+
+terrorist,3,2,Notes | Subject_headings | Subjects,"The upper reaches of Frost Bank Tower, a prominent Austin, Texas, skyscraper || View of  Lower Manhattan from the Manhattan Bridge, 2010. Taken at 3 a.m., this "
+plantation,9,4,Notes | Subject_headings | Subjects | Title,"Five generations on Smith's Plantation, Beaufort, South Carolina || Honolua Store & Warehouse, 502 Office Street, Kapalua, Maui County, HI"
+
+NO
+master,8,6,Description | Notes | Subject_headings | Subjects | Title,"The ""Moongate"" at the Riverside International Friendship Gardens in the Mississi || [Civil War envelope showing an eagle carrying an American flag in its claw and a"
+alcoholic,1,1,Notes,"Das liederliche Kleeblatt, oder, lumpaci vagabundi, ""birthday congratulations"" n"
+alcohol,1,1,Description,[Kitchen appliance]
+gun,8,6,Description | Notes | Title,"The Fire on Market Street || John L. Burns, the old hero of Gettysburgh (i.e. Gettysburg), recovering from hi"
+xxx,1,1,Notes,"Official portrait of President Joe Biden, taken in the Library room at the White"
+supremacy,1,1,Description,Our international thanksgiving dinner / J.S. Pughe.
+hymen,1,1,Notes,Be careful near machinery
+prostitution,1,1,Notes,Youngest parader in New York City suffragist parade
+streetwalking,1,1,Notes,Youngest parader in New York City suffragist parade
+crack,1,1,Notes,"[Abraham Lincoln, head-and-shoulders portrait, traditionally called ""last photog"
+breasts,1,1,Notes,Trance and Dance in Bali
+homicidal,1,1,Notes,The Hitch-Hiker
+unadulterated,1,1,Notes,"Wall hat rack at Boettcher Fort Lodge at Park Range Ranch, a working cattle ranc"
+moorish,1,1,Notes,"Loew's Akron, 182 South Main Street, Akron, Summit County, OH"
+
+
+not words?
+fqc,1,1,Notes,The great train robbery
+fpg,1,1,Notes,The great train robbery
+lc's,1,1,Notes,The great train robbery
+lynched,1,1,Notes,Within Our Gates
