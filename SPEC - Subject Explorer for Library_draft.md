@@ -1,6 +1,6 @@
 # SPEC.md — Subject Explorer for Library of Congress "Free to Use and Reuse"
 
-> **DRAFT v0.1.** Items marked **[TODO]** are not yet measured or built. Numbers marked
+> **DRAFT v0.1.** Items marked **[Task]** are not yet measured or built. Numbers marked
 > *(v2 run)* come from `explore_v2.py` before its junk-value and name-date patches and must
 > be refreshed after rerunning. Nothing in this file should be claimed in the defense unless it
 > is either measured or marked as a known limitation.
