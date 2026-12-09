@@ -1,5 +1,7 @@
+Notes for review_words:
 maybe limit to nouns- use NLTK toolkit
 
+keep but add context
 drug,4,3,Notes | Subject_headings | Subjects,"[A nurse hands a cup of methadone to a man in a medical clinic  at 456 C St., N. || Swim for health in safe and pure pools"
 word - negro (add context)
 slave
