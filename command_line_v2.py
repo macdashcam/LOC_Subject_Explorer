@@ -3,12 +3,12 @@
 """Subject Explorer (command line) for the LoC "Free to Use and Reuse" metadata.
 
 Usage:
-  python subject_explorer.py                          interactive prompt (default data path)
-  python subject_explorer.py DATA.jsonl               interactive prompt, explicit data file
-  python subject_explorer.py -q "lighthouse"          one-shot: related topics + items, then exit
-  python subject_explorer.py -p bridges immigrants    one-shot: path between two topics
-  python subject_explorer.py -q horses --top 5 --items 3
-  python subject_explorer.py -h                       all options
+  python command_line_v2.py                          interactive prompt (default data path)
+  python command_line_v2.py DATA.jsonl               interactive prompt, explicit data file
+  python command_line_v2.py -q "lighthouse"          one-shot: related topics + items, then exit
+  python command_line_v2.py -p bridges immigrants    one-shot: path between two topics
+  python command_line_v2.py -q horses --top 5 --items 3
+  python command_line_v2.py -h                       all options
 
 Matching is lemmatized, so lighthouse / lighthouses and slave / slaves are one topic.
 Interactive commands:  topic words | a -> b | :more | :help | :quit
