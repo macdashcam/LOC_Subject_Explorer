@@ -13,8 +13,8 @@ people who do not know the right search term: **"what is X connected to, and how
 - **Input:** a topic word (e.g. "lighthouses") or a pair of topics.
 - **Output:** (a) related topics ranked by how strongly they overlap with the query, each with
   the catalog items that justify the link; (b) a chain of topics linking two topics, each hop
-  backed by real items; (c) **[TODO]** a third mode (topic/item detail view or bridge-subject
-  list; the course requires at least three).
+  backed by real items; (c) a kid-friendly mode that allows children to easily search through items.
+  
 - **Scope:** one curated collection (2,610 items). It is a discovery prototype, not a
   replacement for the Library's search systems, and its results describe *this sample*, not
   the Library's holdings as a whole.
@@ -39,7 +39,7 @@ people who do not know the right search term: **"what is X connected to, and how
 | `Subjects` (keywords, list) | 97.06% | node source |
 | `Medium`, `Original_format`, `Type_of_resource`, `Genre` | 95.16%, 100%, 92.71%, 69.53% | **only** to build the format stoplist |
 | `Title` | 100% | display |
-| `Id`, `Url` | 100% | **[TODO]** link back to loc.gov |
+| `Id`, `Url` | 100% | link back to loc.gov |
 
 ### 2.3 Cleaning and transformation (rules are implemented in `segments()` and `build_stoplist()`)
 
@@ -57,7 +57,7 @@ people who do not know the right search term: **"what is X connected to, and how
 6. **Format stoplist.** The first segment of every value found in `Medium`,
    `Original_format`, `Type_of_resource` or `Genre` is treated as a description of the
    physical object, not a topic, and excluded. Hand additions: `color`, `hand-colored`,
-   `lantern slides`. Allowlist (rescued as real topics): `ethnography` **[TODO: finalize after
+   `lantern slides`. Allowlist (rescued as real topics): `ethnography` **[Will finalize after
    review]**. Size: 1,186 terms *(v2 run)*.
 7. **Edges.** Nodes a and b are connected iff at least one item carries both. `co[(a,b)]` is
    the count of such items.
@@ -127,15 +127,15 @@ hub-pruned BFS eliminates hub routing entirely and is simpler. **Whether Dijkstr
 penalty is better than hard pruning is not yet established.** Two possible advantages remain
 to be tested: it never fails to find a path (pruned BFS fails on 2% of pairs), and it uses
 edge strength, so it prefers tightly linked hops over loosely linked ones, which pruned BFS
-treats as equal. **[TODO]** Test with 15–20 hand-chosen related pairs judged by a person, and
+treats as equal. **[Task]** Test with 15–20 hand-chosen related pairs judged by a person, and
 report which method returns the more sensible chain. Random pairs are a weak quality measure
 because most are unrelated, and the paths returned for them at high LAM wander through generic
 mid-frequency topics (e.g. `commemoration → domestic life → estates`).
 
-**Choice of LAM.** **[TODO]** Pick from the sweep above plus the human-judged test, and
+**Choice of LAM.** **[Task]** Pick from the sweep above plus the human-judged test, and
 record the reason.
 
-**Scaling.** **[TODO]** Time graph build, neighbors, and Dijkstra at 1k, 2.6k, and ~20k records
+**Scaling.** **[Task]** Time graph build, neighbors, and Dijkstra at 1k, 2.6k, and ~20k records
 (second collection pulled via the loc.gov API), and compare with alternative D on pairs where it
 is feasible.
 
@@ -180,7 +180,7 @@ the parsing rules in §2.3 behave as written on the listed examples.
   offensive terms. They are shown as catalogued.
 - **Freshness.** Snapshot from 2023–2024.
 
-## 6. Tests that back each claim **[TODO: write]**
+## 6. Tests that back each claim **[Task: write]**
 
 | Claim | Test |
 |---|---|
@@ -192,7 +192,7 @@ the parsing rules in §2.3 behave as written on the listed examples.
 | Neighbors | min-shared threshold, matched headings excluded, Jaccard ranking correct on a toy example |
 | Broken-implementation checks | a "shortest path" that returns any path, or a neighbor ranking by raw count, must fail a test |
 
-## 7. Interface **[TODO]**
+## 7. Interface **[Task]**
 
 Streamlit app with: (1) related-topics search, (2) path between two topics with the items
-behind each hop, (3) **[TODO]** third mode.
+behind each hop, (3) kid-friendly mode
