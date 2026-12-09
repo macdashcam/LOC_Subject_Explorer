@@ -29,6 +29,13 @@ people who do not know the right search term: **"what is X connected to, and how
 # 2 Progress:
 Repository Link:
 What runs?
+data_v2.ipynb
+- Jupyter Notebook that runs a preliminary version of the subject connector.
+- sampling results in data_v2_ipynb_output in checkin_outputs folder.
+
+command_line_v2
+- Command line tool 
+- sampling results as screenshots in checkin_outputs
 
 kid-friendly.ipynb
 - output in review folder
@@ -36,6 +43,6 @@ kid-friendly.ipynb
 
 
 
-
 # 3 Confirmation
 I have read the Final Deliverables document, and I understand what the final submission must contain.
+Question - What advice do you have for me to bring this project to an A or A- level?
